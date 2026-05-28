@@ -13,7 +13,7 @@ process.env.DB_PATH = TEST_DB;
 
 // Dynamic import so env vars are set first
 const { default: app } = await import('./app.js');
-const { getDb, closeDb } = await import('./db.js');
+const { closeDb } = await import('./db.js');
 
 function setupTestDb() {
   if (fs.existsSync(TEST_DB)) fs.unlinkSync(TEST_DB);

@@ -93,7 +93,7 @@ const LAST_NAMES = [
 const EMAIL_DOMAINS = [
   'gmail.com', 'naver.com', 'kakao.com', 'daum.net', 'outlook.com', 'yahoo.com',
 ];
-const PLANS: Array<'free' | 'pro' | 'enterprise'> = ['free', 'pro', 'enterprise'];
+// Plan list used for reference — plan-specific amounts are in PLAN_CENTS
 const PLAN_CENTS: Record<string, number> = { free: 0, pro: 4900, enterprise: 19900 };
 const FEATURES: Array<'api_call' | 'export' | 'seat_invite'> = ['api_call', 'export', 'seat_invite'];
 
